@@ -48,7 +48,7 @@ def home():
 @app.get("/exchange-rates")
 def exchange_rates():
     request = Request(
-        https://open-rates.currencyfreaks.com/rates
+        "https://open-rates.currencyfreaks.com/rates",
         headers={"User-Agent": "AccountingSystem/1.0"}
     )
 
